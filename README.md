@@ -8,6 +8,11 @@ This repository is the maintained `excelwebzone/zend-search` fork used by Azine 
 - `ext-iconv`
 - `ext-mbstring`
 
+### Optional document readers
+
+- HTML documents and highlighting use `ext-dom`.
+- DOCX, PPTX and XLSX readers use both `ext-zip` and `ext-simplexml`.
+
 ## Installation
 
 ```bash
