@@ -23,6 +23,11 @@
     "require-dev": {
         "phpunit/phpunit": "^12.5"
     },
+    "suggest": {
+        "ext-dom": "Required by the HTML document reader.",
+        "ext-simplexml": "Required with ext-zip to read DOCX, PPTX and XLSX documents.",
+        "ext-zip": "Required with ext-simplexml to read DOCX, PPTX and XLSX documents."
+    },
     "autoload": {
         "psr-0": {
             "Zend\\Search": ""
